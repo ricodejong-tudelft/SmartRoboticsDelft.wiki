@@ -44,6 +44,8 @@ The approach is important because it offers higher accuracy and reliability comp
 
 The data provided by Smart Robotics consists of around 3000 measurements of 500ms time series. The dataset includes the following values, sampled at a given frequency. Not all variables available are given below, but the most relevant ones are. 
  
+<img width="472" height="316" alt="image" src="https://github.com/user-attachments/assets/ed28e805-0ac9-4473-8ed3-c7d445dd9db7" />
+
  
 ## Current planned tech stack (technologies, frameworks, and tools you are planning to use) 
 Github and Python 
