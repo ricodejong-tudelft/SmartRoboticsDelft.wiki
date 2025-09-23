@@ -60,3 +60,4 @@ Scikit-Learn → lots of classical machine learning algorithms (regression, clas
  
 ## Project backlog. 
 See the project backlog file. 
+https://github.com/ricodejong-tudelft/SmartRoboticsDelft/blob/main/Project%20Backlog.docx
