@@ -21,7 +21,7 @@
 
  
 
-## Problem Definition: 
+## Problem Definition
 In the logistics warehouses from Smart Robotics, bin-picking robots are tasked with retrieving items from a single-SKU tote and placing them individually into shipping cartons. Errors occur when the robotic gripper unintentionally picks multiple items at once or fails to match the expected order quantity. Such errors lead to financial losses for the shipping company (from over-delivery) or dissatisfaction for customers (from under-delivery). 
 
 The current threshold-based method for detecting incorrect picks is not sufficiently accurate or reliable, they give a lot of false positives. To address this, there is a need for a data-driven binary classification model that can: 
