@@ -5,7 +5,7 @@
 
  
 
-## Sub research questions  
+## Subresearch questions  
 
 “How to derive the weight from the sensor and scale data?” 
 
