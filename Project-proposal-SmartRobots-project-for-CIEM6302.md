@@ -1,7 +1,7 @@
 # Project proposal SmartRobots project for CIEM6302 
 
 ## Research Question: 
-“How can a data-driven binary classifier be designed and integrated into a bin-picking system to reliably detect and prevent multi-pick errors in real time, ensuring accurate order fulfillment?” 
+“How can a data-driven binary classifier be designed for a bin-picking system to reliably detect and prevent multi-pick errors in real time, ensuring accurate order fulfillment?” 
 
  
 
