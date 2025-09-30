@@ -9,15 +9,13 @@
 
 “How to derive the weight from the sensor and scale data?” 
 
-“What is the relationship between the derived weight from the sensor data and the expected weight?” 
+“How accurately does the derived sensor-based weight match the expected semi-ground-truth weight?” 
 
-“Do different timeframes during the measurement change the outcome of the binary classifiers?” 
+“How does varying the measurement window size affect the performance of the binary classifier (100 ms, 200ms, 300ms, 400ms, 500ms)?” 
 
-“What model is best suited for training with our dataset and expected output? 
+“What model is best suited for training with our dataset and expected output?"
 
-“A bigger timeframe equals to a higher accuracy in weight determination?”  
-
-“How our method compares with the already existing method the company uses?” 
+“How does our method compares with the already existing method the company uses?” 
 
  
 
