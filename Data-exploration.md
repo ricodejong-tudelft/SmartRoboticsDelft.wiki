@@ -16,3 +16,8 @@ The two figures above show specific expected and measured weights for different 
 <img width="576" height="453" alt="image" src="https://github.com/user-attachments/assets/193c0c02-aa7f-414a-9f61-483d087f6fa3" />
 
 Given above is a plot of a measurement from the sensor versus the expected weight of a random operation as per example. We can see that the sensor data stabalizes to the expected weight over time. 
+
+
+In many of the cases in our dataset, the measured weight does not match the expected weight that closely. To make a fair comparison between different measurements the expected and measured weight were scaled in such a way that expected_weight = 0. This allows us to compare different measurements.
+
+Wwe
