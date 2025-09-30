@@ -10,3 +10,7 @@ The figure shows the relationship between the expected weight and the average we
 <img width="1214" height="505" alt="image" src="https://github.com/user-attachments/assets/4c87e1ff-e3cb-453d-9707-8da3f3011531" />
 
 The two figures above show specific expected and measured weights for different pick operations. The red dots represent the expected weight, and the blue dots the measured weight. The measurments on the x-axis are sorted by time. As we can see the scale sometimes consistenly over- or underestimate the weight for multiple picks in a row. This could potentially mean that the scale has not been callibrated correctly or other causes.
+
+# Sensor data over time
+
+<img width="576" height="453" alt="image" src="https://github.com/user-attachments/assets/193c0c02-aa7f-414a-9f61-483d087f6fa3" />
