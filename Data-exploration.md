@@ -4,4 +4,9 @@ Using the provided data from SmartRobotics several aspects were investigated in 
 
 <img width="691" height="547" alt="image" src="https://github.com/user-attachments/assets/a698b234-b483-4ee8-8c79-ddcc7ee83b95" />
 
-The figure shows the relationship between the expected weight and the average weight from the sensor of the robot arm. As we can see, there is a lot of correlation between the two, which means the scale on the robot arm weighs the packages correctly. Some outliers are visible still, which might be wrong incorrectly picked items or an issue with the sensor 
+The figure shows the relationship between the expected weight and the average weight from the sensor of the robot arm during the pick operation. As we can see, there is a lot of correlation between the two, which means the scale on the robot arm weighs the packages correctly. Some outliers are visible still, which might be wrong incorrectly picked items or an issue with the sensor 
+
+<img width="1214" height="505" alt="image" src="https://github.com/user-attachments/assets/61dff92b-9b14-4f32-9d65-7d7cd48d2224" />
+<img width="1214" height="505" alt="image" src="https://github.com/user-attachments/assets/4c87e1ff-e3cb-453d-9707-8da3f3011531" />
+
+The two figures above show specific expected and measured weights for different pick operations. The red dots represent the expected weight, and the blue dots the measured weight. The measurments on the x-axis are sorted by time. As we can see the scale sometimes consistenly over- or underestimate the weight for multiple picks in a row. This could potentially mean that the scale has not been callibrated correctly or other causes.
