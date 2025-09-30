@@ -17,7 +17,28 @@ The two figures above show specific expected and measured weights for different 
 
 Given above is a plot of a measurement from the sensor versus the expected weight of a random operation as per example. We can see that the sensor data stabalizes to the expected weight over time. 
 
+# Sensor data over time for many measurements
 
-In many of the cases in our dataset, the measured weight does not match the expected weight that closely. To make a fair comparison between different measurements the expected and measured weight were scaled in such a way that expected_weight = 0. This allows us to compare different measurements.
+In many of the cases in our dataset, the measured weight does not match the expected weight that closely. To make a fair comparison between different measurements the expected and measured weight were scaled in such a way that expected_weight = 1. This allows us to compare different measurements. Note that some cases do not have a valid expected_weight.
 
-Wwe
+We compared 500 measurements. 
+
+<img width="567" height="453" alt="plot1" src="https://github.com/user-attachments/assets/adb07912-4424-4647-ad43-f6dfa089ebbd" />
+
+Given above is a plot of all 500 measurements normalized to 1 over time. It is clear that this data is not very insightful, but it does show there is a huge variation within the measurements.
+
+A filter was made to only plot measurements if the measured weight was within a certain percentage of error of the expected weight. This reduces the amount of plots to only include the 'correct' ones. As our data does not include a ground truth this filter could potentially be used to derive a pseudo ground-truth from the raw data itself.
+
+<img width="576" height="453" alt="plot015" src="https://github.com/user-attachments/assets/ddf3d6a1-9a0f-48eb-928d-dd2505ac33b6" />
+
+Given above is a plot of all measurements within 15% of the expected weight. Note that only 171/500 match this criterium.
+
+<img width="576" height="453" alt="plot010" src="https://github.com/user-attachments/assets/1fcc3722-fad2-4eb5-978c-d60d30b58c08" />
+
+Given above is a plot of all measurements within 10% of the expected weight. Note that only 117/500 match this criterium.
+
+<img width="576" height="453" alt="plot005" src="https://github.com/user-attachments/assets/e3ea6fbd-dd1c-4b8d-8e98-b5664a75cb27" />
+
+Given above is a plot of all measurements within 5% of the expected weight. Note that only 64/500 match this criterium.
+
+
