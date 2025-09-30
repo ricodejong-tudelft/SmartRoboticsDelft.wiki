@@ -14,3 +14,5 @@ The two figures above show specific expected and measured weights for different 
 # Sensor data over time
 
 <img width="576" height="453" alt="image" src="https://github.com/user-attachments/assets/193c0c02-aa7f-414a-9f61-483d087f6fa3" />
+
+Given above is a plot of a measurement from the sensor versus the expected weight of a random operation as per example. We can see that the sensor data stabalizes to the expected weight over time. 
