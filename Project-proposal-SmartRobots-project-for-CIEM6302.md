@@ -61,7 +61,7 @@ See the resume of the project backlog or the XLSX file.
 
 ---
 
-## 📌 Sprint Color Legend
+## Sprint Color Legend
 
 <span style="display:inline-block;width:14px;height:14px;background-color:#FFEBEB;border:1px solid #ddd;margin-right:6px;"></span> Sprint 1 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#FFF5CC;border:1px solid #ddd;margin-right:6px;"></span> Sprint 2 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#E6FFCC;border:1px solid #ddd;margin-right:6px;"></span> Sprint 3 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#CCF2FF;border:1px solid #ddd;margin-right:6px;"></span> Sprint 4 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#F3E8FF;border:1px solid #ddd;margin-right:6px;"></span> Sprint 5 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#FFE8F2;border:1px solid #ddd;margin-right:6px;"></span> Sprint 6 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#E8F5FF;border:1px solid #ddd;margin-right:6px;"></span> Sprint 7 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#E9FFE8;border:1px solid #ddd;margin-right:6px;"></span> Sprint 8 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#FFF0D6;border:1px solid #ddd;margin-right:6px;"></span> Sprint 9 &nbsp;&nbsp; <span style="display:inline-block;width:14px;height:14px;background-color:#F0F0F0;border:1px solid #ddd;margin-right:6px;"></span> Sprint 10 &nbsp;&nbsp; 
 
