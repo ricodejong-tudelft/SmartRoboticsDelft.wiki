@@ -60,6 +60,49 @@ Scikit-Learn → lots of classical machine learning algorithms (regression, clas
 See the resume of the project backlog or the XLSX file.
 ---
 <h2>📝 Backlog Tasks</h2>
+<table>
+  <tr>
+    <th>Date</th>
+    <th>Sprint</th>
+    <th>Task</th>
+    <th>Done When</th>
+    <th>Responsible</th>
+    <th>Priority</th>
+  </tr>
+  <tr style="background-color:#FFEBEB;">
+    <td>01.Sep</td>
+    <td>1</td>
+    <td>Choosing the project</td>
+    <td>Assigned to a project</td>
+    <td>All</td>
+    <td>1</td>
+  </tr>
+  <tr style="background-color:#FFF5CC;">
+    <td>03.Sep</td>
+    <td>1</td>
+    <td>Keep in track of the planning</td>
+    <td>Complete backlog</td>
+    <td>Fleur</td>
+    <td>2</td>
+  </tr>
+  <tr style="background-color:#E6FFCC;">
+    <td>09.Sep</td>
+    <td>2</td>
+    <td>Getting familiar with the company</td>
+    <td>Know what the company does</td>
+    <td>All</td>
+    <td>3</td>
+  </tr>
+  <tr style="background-color:#CCF2FF;">
+    <td>11.Sep</td>
+    <td>2</td>
+    <td>Collect the test data</td>
+    <td>Test data collected</td>
+    <td>Rico</td>
+    <td>4</td>
+  </tr>
+</table>
+
 
 | Date  | 01.Sep | 03.Sep | 09.Sep | 11.Sep | 16.Sep | 18.Sep |23.Sep |25.Sep | 30.Sep | 02.Oct | 07.Oct | 09.Oct | 14.Oct | 16.Oct | 21.Oct | 23.Oct | 28.Oct | 30.Oct | 04.Nov |
 | ------------- | ------------- |
