@@ -61,10 +61,11 @@ See the resume of the project backlog or the XLSX file.
 ---
 <h2>📝 Backlog Tasks</h2>
 
-| Date  | 1.Sept |
+| Date  | 01.Sep | 03.Sep | 09.Sep | 11.Sep | 16.Sep | 18.Sep |23.Sep |25.Sep | 30.Sep | 02.Oct | 07.Oct | 09.Oct | 14.Oct | 16.Oct | 21.Oct | 23.Oct | 28.Oct | 30.Oct | 04.Nov |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Week  | 1  | 1  | 2  | 2  | 3  | 3  | 4  | 4  | 5  | 5  | 6  | 6  | 7  | 7  | 8  | 8  | 9  | 9  | 10 |
+| Task/Sprint  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Choosing the project |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 
 
 https://github.com/ricodejong-tudelft/SmartRoboticsDelft/blob/main/Backlog%20advanced%20data%20science%20.xlsx
