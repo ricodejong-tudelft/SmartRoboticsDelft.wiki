@@ -16,9 +16,9 @@ Every part of the pipeline has its own wiki page. Except for The Model training,
 
 [4. Model 1: Complex](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/5.-Model-training)
 
-[6. Model 2: Simple](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/6.-Model-evaluation)
+[5. Model 2: Simple](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/6.-Model-evaluation)
 
-[7. Model 3: NN](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/7.-Hyperparameter-tuning)
+[6. Model 3: NN](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/7.-Hyperparameter-tuning)
 
 [7. Model selection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/4.-Model-selection)
 
