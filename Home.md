@@ -2,7 +2,7 @@
 
 Welcome to the portfolio of the Smart Robotics team. The portfolio is devoted to the mechinelearn pipeline shown in the figure below.
 
-<img width="359" height="466" alt="pipeline" src="https://github.com/user-attachments/assets/8de6b9bf-098a-40d3-bff5-53113a570b97" />
+<img width="359" height="466" alt="pipeline" src="https://github.com/user-attachments/assets/3a2fbbb1-071d-4dbb-9307-e78de3a360a5" />
 
 For every part of the pipeline has its own wiki. Except for The Model training, Evaluation and Hyperparameter tuning. As there are three models all those steps are appleid to all the three models.
 
