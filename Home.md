@@ -20,7 +20,7 @@ Every part of the pipeline has its own wiki page. Except for The Model training,
 
 [6. Model 3: NN](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/6.-Model-3:-NN)
 
-[7. Model selection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/4.-Model-selection)
+[7. Model selection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/7.-Model-selection)
 
 [8. Model Deployment](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/8.-Model-Deployment)
 
