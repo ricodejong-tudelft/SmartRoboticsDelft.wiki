@@ -10,9 +10,9 @@ Every part of the pipeline has its own wiki page. Except for The Model training,
 
 [1. Problem Definition](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/1.-Problem-Definition)
 
-[2. Data collection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/2.-Data-collection)
+[2. Data collection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/2.-Data-Collection-&-Exploration)
 
-[3. Feature engineering](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/3.-Feature-engineering)
+[3. Feature engineering](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/3.-Feature-Engineering)
 
 [4. Model 1: Complex](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/4.-Model-1:-Complex)
 
@@ -20,10 +20,10 @@ Every part of the pipeline has its own wiki page. Except for The Model training,
 
 [6. Model 3: NN](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/6.-Model-3:-NN)
 
-[7. Model selection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/7.-Model-selection)
+[7. Model selection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/7.-Model-Selection)
 
 [8. Model Deployment](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/8.-Model-Deployment)
 
-[9. Monitoring & maintenance](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/9.-Monitoring-&-maintenance)
+[9. Monitoring & maintenance](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/9.-Monitoring-&-Maintenance)
 
 ## Conclusion 
