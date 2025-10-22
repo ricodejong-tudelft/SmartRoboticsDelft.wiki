@@ -26,4 +26,6 @@ Every part of the pipeline has its own wiki page. Except for The Model training,
 
 [9. Monitoring & maintenance](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/9.-Monitoring-&-Maintenance)
 
+[Project Backlog Diary](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/Project-Backlog-Diary)
+
 ## Conclusion 
