@@ -8,6 +8,8 @@ Welcome to the portfolio of the Smart Robotics team. The portfolio is devoted to
 
 Every part of the pipeline has its own wiki page. Except for The Model training, Evaluation and Hyperparameter tuning, as there are three models all those steps are applied to all the three models.
 
+Click the links below to directly acces the chapters.
+
 [1. Problem Definition](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/1.-Problem-Definition)
 
 [2. Data collection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/2.-Data-Collection-&-Exploration)
