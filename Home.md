@@ -20,7 +20,7 @@ Click the links below to directly acces the chapters.
 
 [5. Model 2: Simple](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/5.-Model-2:-Simple)
 
-[6. Model 3: NN](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/6.-Model-3:-NN)
+[6. Model 3: NN](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/6.-Model-3:-CNN)
 
 [7. Model selection](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/7.-Model-Selection)
 
@@ -28,6 +28,6 @@ Click the links below to directly acces the chapters.
 
 [9. Monitoring & maintenance](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/9.-Monitoring-&-Maintenance)
 
-[Project Backlog Diary](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/Project-Backlog-Diary)
+[Appendix 1. Project Backlog Diary](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/Appendix-1.-Project-Backlog-Diary)
 
 ## Conclusion 
