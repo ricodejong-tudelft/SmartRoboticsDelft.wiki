@@ -137,8 +137,8 @@ https://github.com/ricodejong-tudelft/SmartRoboticsDelft/blob/main/Backlog%20adv
 
 ### Week 10:
 - Date: 04 November
-New Task(s):
-Task(s) in process:
-Completed Task(s): Final presentation done
-Stakeholder Feedback:
-Other notes:
+  - New Task(s):
+  - Task(s) in process:
+  - Completed Task(s): Final presentation done
+  - Stakeholder Feedback:
+  - Other notes:
