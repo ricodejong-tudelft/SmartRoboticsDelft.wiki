@@ -1,5 +1,8 @@
 ## Machine Learning Smart Robotics Project Backlog Diary. 
-You can see the project backlog in this XLSX file.
+You can see the project backlog:
+<img width="2162" height="1119" alt="image" src="https://github.com/user-attachments/assets/75a34f78-a0cc-494a-9cc7-d488c25da2a6" />
+
+Or also here in this XLSX file.
 
 https://github.com/ricodejong-tudelft/SmartRoboticsDelft/blob/main/Backlog%20advanced%20data%20science%20.xlsx
 
