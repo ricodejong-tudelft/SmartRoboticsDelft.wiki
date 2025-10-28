@@ -5,52 +5,52 @@ https://github.com/ricodejong-tudelft/SmartRoboticsDelft/blob/main/Backlog%20adv
 
 ## Changing/Update by the Week in the backlog:
 ### Week 1:
-- Date: 01 September
-New Task(s): Choosing the project
-Task(s) in process:
-Completed Task(s): 
-Removed or Deprioritized Task(s):
-Reasons/Context:
-Stakeholder Feedback:
+- Date: 01 September  
+New Task(s): Choosing the project  
+Task(s) in process:  
+Completed Task(s):  
+Removed or Deprioritized Task(s):  
+Reasons/Context:  
+Stakeholder Feedback:  
 Other notes:
 
-- Date: 03 September
-New Task(s):
-Task(s) in process:
-Completed Task(s): Choosing the project
-Stakeholder Feedback:
-Other notes:
+- Date: 03 September  
+New Task(s):  
+Task(s) in process:  
+Completed Task(s): Choosing the project  
+Stakeholder Feedback:  
+Other notes:  
 
 ### Week 2:
-- Date: 09 September
-New Task(s): 
-Task(s) in process:
-Completed Task(s): Project assigned
-Stakeholder Feedback:
-Other notes:
+- Date: 09 September  
+New Task(s):  
+Task(s) in process:  
+Completed Task(s): Project assigned  
+Stakeholder Feedback:  
+Other notes:  
 
-- Date: 11 September
-New Task(s): First plots and get familiar with the structure of the data collected
-Task(s) in process:
-Completed Task(s): Create GitHub and Task planning, Company familiarization, and test data collected (2 files)
-Stakeholder Feedback:
-Other notes:
+- Date: 11 September  
+New Task(s): First plots and get familiar with the structure of the data collected  
+Task(s) in process:  
+Completed Task(s): Create GitHub and Task planning, Company familiarization, and test data collected (2 files)  
+Stakeholder Feedback:  
+Other notes:  
 
 ### Week 3:
-- Date: 16 September
-New Task(s): Formulate Sub-research questions, more data collection, define tech stack
-Task(s) in process:
-Completed Task(s): First plots and get familiar with the structure of the data collected, company meeting
-Stakeholder Feedback: 
-Other notes:
+- Date: 16 September  
+New Task(s): Formulate Sub-research questions, more data collection, define tech stack  
+Task(s) in process:  
+Completed Task(s): First plots and get familiar with the structure of the data collected, company meeting  
+Stakeholder Feedback:  
+Other notes:  
 
 ### Week 4:
-- Date: 23 September
-New Task(s): Data processing, coding the visualization, and choosing the visualization
-Task(s) in process:
-Completed Task(s): Sub-reserch questions formulated, data 1 collected (~3500 files), tech stack defined
-Stakeholder Feedback: Send more data (3500 files) 
-Other notes:
+- Date: 23 September  
+New Task(s): Data processing, coding the visualization, and choosing the visualization  
+Task(s) in process:  
+Completed Task(s): Sub-reserch questions formulated, data 1 collected (~3500 files), tech stack defined  
+Stakeholder Feedback: Send more data (3500 files)  
+Other notes:  
 
 - Date: 25 September
 New Task(s):
