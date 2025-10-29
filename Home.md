@@ -28,6 +28,7 @@ Click the links below to directly acces the chapters.
 
 [9. Monitoring & maintenance](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/9.-Monitoring-&-Maintenance)
 
+[10. Conclusion](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/Conclusion)
+
 [Appendix 1. Project Backlog Diary](https://github.com/ricodejong-tudelft/SmartRoboticsDelft/wiki/Appendix-1.-Project-Backlog-Diary)
 
-## Conclusion 
