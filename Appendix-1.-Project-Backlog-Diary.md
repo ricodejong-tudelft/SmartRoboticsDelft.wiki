@@ -133,7 +133,7 @@ https://github.com/ricodejong-tudelft/SmartRoboticsDelft/blob/main/Backlog%20adv
 - Date: 29 October
   - New Task(s): Create final presentation
   - Task(s) in process:
-  - Completed Task(s):
+  - Completed Task(s): Final project portfolio submission
   - Stakeholder Feedback:
   - Other notes:
 
